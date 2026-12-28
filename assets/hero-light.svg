@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Murasoli Balaji - Full-Stack and AI Engineer">
+  <defs>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#db2777"/>
+      <stop offset="55%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="borderShine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#db2777" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#e2e8f0" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="18%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#db2777" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#db2777" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="86%" cy="84%" r="44%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <clipPath id="heroClip">
+      <rect x="0.5" y="0.5" width="1199" height="319" rx="18"/>
+    </clipPath>
+  </defs>
+  <style>
+    .fade1 { opacity: 0; animation: rise 0.65s ease-out 0.05s forwards; }
+    .fade2 { opacity: 0; animation: rise 0.65s ease-out 0.18s forwards; }
+    .fade3 { opacity: 0; animation: rise 0.65s ease-out 0.30s forwards; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; transform-origin: center; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(8px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.38; }
+    }
+    @keyframes blink {
+      0%, 49%  { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Card frame & ambient layers -->
+  <g clip-path="url(#heroClip)">
+    <rect width="1200" height="320" fill="#ffffff"/>
+    <rect width="1200" height="320" fill="url(#dotGrid)"/>
+    <rect width="1200" height="320" fill="url(#orb1)"/>
+    <rect width="1200" height="320" fill="url(#orb2)"/>
+    <!-- Crisp top hairline accent -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accentGrad)"/>
+    <!-- Subtle diagonal architectural rings -->
+    <circle cx="1090" cy="40" r="190" fill="none" stroke="#e2e8f0" stroke-width="1" opacity="0.55"/>
+    <circle cx="1090" cy="40" r="135" fill="none" stroke="#db2777" stroke-width="1" opacity="0.16" stroke-dasharray="6 8"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="18" fill="none" stroke="url(#borderShine)" stroke-width="1.25"/>
+
+  <!-- Left column: identity -->
+  <g class="fade1">
+    <!-- Status pill -->
+    <rect x="52" y="46" width="292" height="30" rx="15" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+    <circle cx="70" cy="61" r="4" fill="#16a34a" class="pulse"/>
+    <circle cx="70" cy="61" r="8" fill="#16a34a" opacity="0.18"/>
+    <text x="84" y="65.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="600" fill="#475569">OPEN TO COLLABS · TAMIL NADU, IN</text>
+  </g>
+
+  <g class="fade2">
+    <text x="52" y="138" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="-1.6" fill="#0f172a">Murasoli <tspan fill="url(#accentGrad)">Balaji</tspan></text>
+    <text x="54" y="172" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" fill="#475569">Full-Stack Developer &amp; AI Engineer</text>
+    <text x="54" y="196" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="500" fill="#64748b">B.Tech Information Technology · Kongu Engineering College</text>
+  </g>
+
+  <!-- Subtle capability pills -->
+  <g class="fade3">
+    <rect x="52" y="220" width="142" height="34" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+    <circle cx="70" cy="237" r="3.5" fill="#db2777"/>
+    <text x="82" y="241.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="600" fill="#0f172a">Applied AI</text>
+
+    <rect x="206" y="220" width="152" height="34" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+    <circle cx="224" cy="237" r="3.5" fill="#7c3aed"/>
+    <text x="236" y="241.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="600" fill="#0f172a">Full-Stack Web</text>
+
+    <rect x="370" y="220" width="166" height="34" rx="10" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+    <circle cx="388" cy="237" r="3.5" fill="#0284c7"/>
+    <text x="400" y="241.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="600" fill="#0f172a">GIS &amp; Simulation</text>
+
+    <text x="54" y="284" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#64748b">$ echo &quot;I can do this all day.&quot;<tspan class="cursor" fill="#db2777"> ▍</tspan></text>
+  </g>
+
+  <!-- Right column: Terminal JSON card -->
+  <g class="fade2">
+    <rect x="752" y="52" width="396" height="218" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+    <!-- Window chrome -->
+    <rect x="752" y="52" width="396" height="36" rx="14" fill="#f1f5f9"/>
+    <rect x="752" y="74" width="396" height="14" fill="#f1f5f9"/>
+    <line x1="752" y1="88" x2="1148" y2="88" stroke="#e2e8f0" stroke-width="1"/>
+    <circle cx="774" cy="70" r="5" fill="#ff5f57"/>
+    <circle cx="791" cy="70" r="5" fill="#febc2e"/>
+    <circle cx="808" cy="70" r="5" fill="#28c840"/>
+    <text x="950" y="74" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#64748b">~/murasolib/profile.json</text>
+
+    <!-- JSON body -->
+    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13">
+      <text x="774" y="116" fill="#94a3b8">{</text>
+      <text x="792" y="140"><tspan fill="#0369a1">&quot;handle&quot;</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#be185d">&quot;@MurasoliB&quot;</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="792" y="164"><tspan fill="#0369a1">&quot;stack&quot;</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#94a3b8">[</tspan><tspan fill="#be185d">&quot;Python&quot;</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#be185d">&quot;Java&quot;</tspan><tspan fill="#94a3b8">, </tspan><tspan fill="#be185d">&quot;TS&quot;</tspan><tspan fill="#94a3b8">],</tspan></text>
+      <text x="792" y="188"><tspan fill="#0369a1">&quot;building&quot;</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#be185d">&quot;Cadence &amp; ULTRON AI&quot;</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="792" y="212"><tspan fill="#0369a1">&quot;portfolio&quot;</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#be185d">&quot;murasolib.github.io&quot;</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="792" y="236"><tspan fill="#0369a1">&quot;shipping&quot;</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#6d28d9">true</tspan></text>
+      <text x="774" y="256" fill="#94a3b8">}</text>
+    </g>
+  </g>
+</svg>

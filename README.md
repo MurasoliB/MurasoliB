@@ -1,213 +1,162 @@
-<!-- MURASOLI BALAJI | CAPTAIN AMERICA DARK BLUE THEME -->
-
-<!-- ================= HEADER SECTION ================= -->
-<div align="center">
-  <!-- NEW HEADER: Animated Captain America Shield Banner with Text -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:B22234,100:0A192F&height=250&section=header&text=MURASOLI%20BALAJI&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=I%20CAN%20DO%20THIS%20ALL%20DAY&descSize=20&descAlignY=60&animation=fadeIn" alt="Murasoli Balaji Captain America-inspired banner"/>
-  
-  <br/>
-  
-  <!-- Animated Typing Text (Dark Blue) -->
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=22&duration=2000&pause=500&color=1E3A8A&center=true&vCenter=true&width=850&height=70&lines=%E2%9A%A1+AWAKEN+THE+TECH+AVENGER+%E2%9A%A1;B.TECH+IT+%7C+KONGU+ENGINEERING+COLLEGE;JAVA+%7C+PYTHON+%7C+FULL+STACK;BUILDING+ULTRON+AI+%7C+GIS+FLOOD+SIMULATION;CODE.+INNOVATE.+PROTECT+THE+FUTURE." alt="Animated superhero developer text"/>
-  
-  <br/><br/>
-  
-  <!-- Animated Social Badges (Dark Blue, Red, White) -->
-  <a href="https://github.com/murasolib">
-    <img src="https://img.shields.io/badge/GITHUB-FOLLOW-0A192F?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=1E3A8A" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/murasolibalaji">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A192F?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=1E3A8A" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:balajimurasoli@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-CONTACT_ME-0A192F?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=B22234" alt="Email"/>
-  </a>
-  
-  <br/><br/>
-  
-  <!-- Animated Visitor Counter -->
-  <img src="https://hits.sh/github.com/murasolib/murasolib.svg?style=for-the-badge&label=VISITORS&color=B22234&labelColor=0A192F" alt="Profile visitor counter"/>
-  
-  <br/><br/>
-  
-  <!-- Animated Blinking Divider (Blue & Red) -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,50:B22234,100:1E3A8A&height=6&section=header&animation=blinking" alt="Energy divider"/>
-</div>
-
-<!-- ================= ABOUT SECTION ================= -->
-<h2 align="center">🦸 ABOUT THE DEVELOPER</h2>
+<!-- Murasoli Balaji · Obsidian Bento GitHub Profile -->
 
 <div align="center">
-  <!-- Animated Badge -->
-  <img src="https://img.shields.io/badge/IDENTITY-TECH_AVENGER-1E3A8A?style=for-the-badge&logo=probot&logoColor=FFFFFF&labelColor=B22234" alt="Tech Avenger"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Murasoli Balaji — Full-Stack Developer &amp; AI Engineer" src="./assets/hero-dark.svg" width="100%" />
+</picture>
+
+<br/>
+
+<a href="https://murasolib.github.io/"><img src="https://img.shields.io/badge/Portfolio-murasolib.github.io-ff2e97?style=flat-square&logo=githubpages&logoColor=white&labelColor=111622" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/murasolibalaji"><img src="https://img.shields.io/badge/LinkedIn-murasolibalaji-a855f7?style=flat-square&logo=linkedin&logoColor=white&labelColor=111622" alt="LinkedIn" /></a>
+<a href="mailto:balajimurasoli@gmail.com"><img src="https://img.shields.io/badge/Email-balajimurasoli%40gmail.com-38bdf8?style=flat-square&logo=gmail&logoColor=white&labelColor=111622" alt="Email" /></a>
+<a href="https://cadence-timetable.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Cadence-22c55e?style=flat-square&logo=vercel&logoColor=white&labelColor=111622" alt="Cadence Live Demo" /></a>
+<img src="https://hits.sh/github.com/murasolib/murasolib.svg?style=flat-square&label=Views&color=db2777&labelColor=111622" alt="Profile views" />
+
 </div>
 
-<!-- Animated GIF -->
-<img align="right" width="290" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="Developer animation"/>
+<br/>
 
-Hey there! 👋 I'm **Murasoli Balaji**, an Information Technology undergraduate at **Kongu Engineering College**, passionate about software development, artificial intelligence, and solving real-world problems through technology.
+### About
 
-- 🎓 **Education:** B.Tech Information Technology
-- 📍 **Location:** Tiruvannamalai, Tamil Nadu, India
-- 💻 **Core Skills:** Java, Python, C, DSA and OOP
-- 🌐 **Web Development:** React, Node.js, Express and MongoDB
-- 🤖 **AI Projects:** ULTRON Voice Assistant and intelligent automation
-- 🌊 **Research Interests:** GIS, DEM processing and flood simulation
-- 🎯 **Mission:** Improve problem-solving skills, crack placements and build useful projects
+I'm **Murasoli Balaji**, an Information Technology undergraduate at **Kongu Engineering College** (Tamil Nadu, India) focused on building practical full-stack platforms, applied AI systems, and spatial simulation tools.
 
-<br clear="right"/>
+- **Building now:** [Cadence](https://github.com/MurasoliB/cadence-timetable) (constraint-based timetable scheduling) and [ULTRON AI](https://github.com/MurasoliB/Ultron-The-AI-Assistant) (voice & desktop automation).
+- **Interests:** Full-stack engineering, applied ML / LLM tooling, GIS & hydrology modeling, DSA & system design.
+- **Reach out:** [balajimurasoli@gmail.com](mailto:balajimurasoli@gmail.com) · [murasolib.github.io](https://murasolib.github.io/)
+
+<br/>
+
+### Live Telemetry
 
 <div align="center">
-  <br/>
-  <i>"I can do this all day."</i>
-  <br/><br/>
-  <!-- Animated Blinking Divider -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,50:B22234,100:1E3A8A&height=6&section=header&animation=blinking" alt="Energy divider"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+  <img alt="Live GitHub telemetry dashboard for MurasoliB" src="./assets/stats-dark.svg" width="100%" />
+</picture>
 </div>
 
-<!-- ================= TECH ARSENAL ================= -->
-<h2 align="center">⚡ THE TECH ARSENAL</h2>
+<br/>
 
-<div align="center">
-  <h3>💻 Core Programming</h3>
-  <img src="https://skillicons.dev/icons?i=java,python,c,js,ts,dart&theme=dark&perline=6" alt="Programming languages"/>
-  
-  <h3>🌐 Full-Stack Development</h3>
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,svelte,nodejs,express&theme=dark&perline=7" alt="Web development technologies"/>
-  
-  <h3>🗄️ Databases and Backend</h3>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite,firebase&theme=dark&perline=5" alt="Databases"/>
-  
-  <h3>🤖 AI, Cloud and Developer Tools</h3>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,git,github,vscode,docker,linux,aws,gcp,flutter,postman&theme=dark&perline=6" alt="AI and developer tools"/>
-  
-  <br/>
-  <!-- Animated Blinking Divider -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,50:B22234,100:1E3A8A&height=6&section=header&animation=blinking" alt="Energy divider"/>
-</div>
+### Featured Projects
 
-<!-- ================= PROJECTS ================= -->
-<h2 align="center">🚀 PROJECTS FROM THE MULTIVERSE</h2>
-
-<table width="100%">
-<tr>
-<td width="50%" align="center" valign="top">
-  <img src="https://img.shields.io/badge/PROJECT_01-SHIELD_PROTOCOL-1E3A8A?style=for-the-badge&labelColor=B22234&logoColor=FFFFFF" alt="Project one"/>
-  <h3>🤖 ULTRON AI</h3>
-  <img width="100" src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" alt="AI animation"/>
-  <p><strong>Personal Voice AI Assistant</strong></p>
-  <p>A Python-based assistant designed to make computer interaction smarter and more convenient.</p>
-  <ul align="left">
-    <li>🎙️ Voice input and spoken responses</li>
-    <li>🖥️ Windows application automation</li>
-    <li>🧠 Context-aware assistant memory</li>
-    <li>⚙️ Smart command execution</li>
-  </ul>
-  <p><strong>Tech Stack</strong></p>
-  <img src="https://img.shields.io/badge/Python-0A192F?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python"/>
-  <img src="https://img.shields.io/badge/Voice_AI-1E3A8A?style=flat-square" alt="Voice AI"/>
-  <img src="https://img.shields.io/badge/Automation-B22234?style=flat-square" alt="Automation"/>
-  <br/><br/>
-  <a href="https://github.com/murasolib?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_PROJECT-0A192F?style=for-the-badge&logo=github&logoColor=1E3A8A&labelColor=B22234" alt="Explore ULTRON project"/>
-  </a>
-</td>
-<td width="50%" align="center" valign="top">
-  <img src="https://img.shields.io/badge/PROJECT_02-FREEDOM_PROTOCOL-1E3A8A?style=for-the-badge&labelColor=B22234&logoColor=FFFFFF" alt="Project two"/>
-  <h3>🌊 GIS FLOOD SIMULATION</h3>
-  <img width="100" src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" alt="Earth animation"/>
-  <p><strong>Flood and Dam-Break Modeling</strong></p>
-  <p>A geospatial simulation project focused on understanding terrain, water flow and flood inundation.</p>
-  <ul align="left">
-    <li>🗺️ Digital Elevation Model processing</li>
-    <li>💧 Dam-break and flood-flow modeling</li>
-    <li>📊 Flood-depth visualization</li>
-    <li>📁 Geospatial data export</li>
-  </ul>
-  <p><strong>Tech Stack</strong></p>
-  <img src="https://img.shields.io/badge/GIS-0A192F?style=flat-square&logoColor=FFFFFF" alt="GIS"/>
-  <img src="https://img.shields.io/badge/DEM-1E3A8A?style=flat-square" alt="DEM"/>
-  <img src="https://img.shields.io/badge/HYDROLOGY-B22234?style=flat-square" alt="Hydrology"/>
-  <br/><br/>
-  <a href="https://github.com/murasolib?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_PROJECT-0A192F?style=for-the-badge&logo=github&logoColor=1E3A8A&labelColor=B22234" alt="Explore flood simulation project"/>
-  </a>
-</td>
-</tr>
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/MurasoliB/cadence-timetable">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/cadence-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/cadence-light.svg" />
+          <img alt="Cadence Timetable" src="./assets/projects/cadence-dark.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/MurasoliB/Ultron-The-AI-Assistant">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/ultron-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/ultron-light.svg" />
+          <img alt="ULTRON AI" src="./assets/projects/ultron-dark.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/MurasoliB/Flood-Simulation-GIS">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/flood-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/flood-light.svg" />
+          <img alt="GIS Flood Simulation" src="./assets/projects/flood-dark.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/MurasoliB/Student-Details-Search-Using-Natural-Language-Query">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/nlq-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/nlq-light.svg" />
+          <img alt="NL Student Search" src="./assets/projects/nlq-dark.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/MurasoliB/Oral-Cancer-Prediction-Using-Artificial-Intelligence">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/oralvision-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/oralvision-light.svg" />
+          <img alt="OralVision AI" src="./assets/projects/oralvision-dark.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/MurasoliB/Centralised-Clubs-Cells">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/clubs-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/projects/clubs-light.svg" />
+          <img alt="Centralised Clubs &amp; Cells" src="./assets/projects/clubs-dark.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
 </table>
 
 <div align="center">
-  <br/>
-  <!-- Animated Blinking Divider -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,50:B22234,100:1E3A8A&height=6&section=header&animation=blinking" alt="Energy divider"/>
+<sub>Also explore: <a href="https://github.com/MurasoliB/Student_Evaluation_Using_Java_JDBC"><strong>Student Evaluation System</strong></a> (Java · JDBC · MySQL · ★ 3) &nbsp;·&nbsp; <a href="https://github.com/MurasoliB/Global-Cold-Chain-Logistics-Vaccine-Temperature-Audit-System"><strong>Cold Chain Vaccine Audit</strong></a> (Java · MongoDB Atlas · IoT) &nbsp;·&nbsp; <a href="https://github.com/MurasoliB?tab=repositories"><strong>View all repositories →</strong></a></sub>
 </div>
 
-<!-- ================= TELEMETRY ================= -->
-<h2 align="center">📊 DEVELOPER TELEMETRY</h2>
+<br/>
+
+### Stack &amp; Capabilities
 
 <div align="center">
-  <!-- Stats Cards styled with Dark Blue, Red, White -->
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=murasolib&show_icons=true&hide_border=true&bg_color=0A192F&title_color=B22234&icon_color=FFFFFF&text_color=FFFFFF&rank_icon=percentile&border_radius=15" alt="GitHub statistics"/>
-  
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=murasolib&layout=compact&hide_border=true&bg_color=0A192F&title_color=B22234&text_color=FFFFFF&langs_count=8&border_radius=15" alt="Most-used languages"/>
-  
-  <br/><br/>
-  
-  <img width="75%" src="https://streak-stats.demolab.com?user=murasolib&hide_border=true&background=0A192F&ring=B22234&fire=FFFFFF&currStreakLabel=B22234&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=B22234&dates=AAAAAA&border_radius=15" alt="GitHub contribution streak"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img alt="Technology Stack &amp; Capabilities" src="./assets/stack-dark.svg" width="100%" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,ts,js,c,react,svelte,nodejs,express,postgres,mysql,mongodb,pytorch,docker,git,linux&theme=dark&perline=16" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,java,ts,js,c,react,svelte,nodejs,express,postgres,mysql,mongodb,pytorch,docker,git,linux&theme=light&perline=16" />
+  <img alt="Tech stack icons" src="https://skillicons.dev/icons?i=python,java,ts,js,c,react,svelte,nodejs,express,postgres,mysql,mongodb,pytorch,docker,git,linux&theme=dark&perline=16" />
+</picture>
 </div>
 
+<br/>
+
+### Contribution Activity
+
 <div align="center">
-  <br/>
-  <!-- Animated Blinking Divider -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,50:B22234,100:1E3A8A&height=6&section=header&animation=blinking" alt="Energy divider"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MurasoliB/MurasoliB/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MurasoliB/MurasoliB/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/MurasoliB/MurasoliB/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 </div>
 
-<!-- ================= SNAKE ANIMATION ================= -->
-<h2 align="center">🐍 THE CONTRIBUTION GAUNTLET</h2>
+<br/>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/murasolib/murasolib/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/murasolib/murasolib/output/github-contribution-grid-snake.svg"/>
-    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/murasolib/murasolib/output/github-contribution-grid-snake.svg" width="100%"/>
-  </picture>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img alt="Build · Ship · Iterate" src="./assets/footer-dark.svg" width="100%" />
+</picture>
 
-<!-- ================= FOOTER SECTION ================= -->
-<div align="center">
-  <br/>
-  <!-- Animated Blinking Divider -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,50:B22234,100:1E3A8A&height=6&section=header&animation=blinking" alt="Energy divider"/>
-  
-  <br/>
-  
-  <h2>🤝 ASSEMBLE WITH ME</h2>
-  
-  <!-- Animated Handshake GIF -->
-  <img width="100" src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" alt="Handshake animation"/>
-  
-  <br/><br/>
-  
-  <p><strong>Have an idea? Let's build something extraordinary.</strong></p>
-  
-  <!-- Animated Footer Links -->
-  <a href="https://github.com/murasolib">
-    <img src="https://img.shields.io/badge/GITHUB-@MURASOLIB-0A192F?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=1E3A8A" alt="GitHub profile"/>
-  </a>
-  <a href="https://www.linkedin.com/in/murasolibalaji">
-    <img src="https://img.shields.io/badge/LINKEDIN-MURASOLI_BALAJI-0A192F?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=1E3A8A" alt="LinkedIn profile"/>
-  </a>
-  <a href="mailto:balajimurasoli@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-LET'S_CONNECT-0A192F?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=B22234" alt="Send email"/>
-  </a>
-  
-  <br/><br/><br/>
-  
-  <!-- NEW FOOTER: Solid "Slice" Animation (Dark Navy & Red, No Washout) -->
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:B22234,100:0A192F&height=150&section=footer" alt="Animated superhero footer"/>
-  
-  <h3>⚡ BUILD • INNOVATE • REPEAT ⚡</h3>
-  <sub>Inspired by superhero cinema. Powered by curiosity and code.</sub>
-  
-  <br/><br/>
+<br/>
+<sub>
+  <a href="https://murasolib.github.io/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://github.com/MurasoliB">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/murasolibalaji">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:balajimurasoli@gmail.com">Email</a>
+</sub>
 </div>
